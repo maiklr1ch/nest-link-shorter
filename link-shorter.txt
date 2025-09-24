@@ -1,0 +1,7 @@
+Link shorter Nest.js
+
+- Authorizaion/registration via JWT
+- Shorten links findable by slug
+- Stats for link creator (user agents, countries of clicks)
+- Middleware for logging all requests
+- Custom decorator for User-agent, Cookies, Auth, User
